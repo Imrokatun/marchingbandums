@@ -1,0 +1,53 @@
+body {
+  font-size: 1.3333333333333333vw;
+}
+
+/* Max Font Size */
+@media screen and (min-width:1200px) {
+  body {
+    font-size: 16px;
+  }
+}
+
+/* Container Max Width */
+.container {
+  max-width: 75em;
+  width: 90%;
+  margin: 0 auto;;
+}
+
+.tab-item {
+  padding: 1.5em 0;
+  color: #1a1a1a;
+  cursor: pointer;
+}
+
+.tab-item.active {
+  padding: 1.5em;
+  background-color: var(--color-secondary);
+  color: white;
+}
+
+.tab-content{
+  display: none;
+}
+
+.tab-content.active{
+  display: block;
+}
+
+.gallery-item {
+  width: 21.875em;
+  height: 21.875em;
+  transition: height .5s;
+}
+
+#gallery-slide .owl-item.center .gallery-item{
+  height: 37.5em;
+}
+
+#gallery-slide .owl-stage{
+  display: flex;
+  align-items: center;
+  height: 37.5em;
+}
